@@ -1,5 +1,6 @@
-Seminar 2:
+Today we had the Seminar 2:
 
+We discussed with Oliver about our plan
 Assemblers that we will use:
 - SOAP 
 - Abyss
