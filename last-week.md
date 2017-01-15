@@ -35,6 +35,14 @@ The k=64 seems to be reasonable because the reads are 75 nt and enriched for cpD
 
 * The statistics are:
 
+
+|     n| n.500| L50| min| N80|N50   |N20   |E.size |   max|   sum|name                |
+|-----:|-----:|---:|---:|---:|:-----|:-----|:------|-----:|-----:|:-------------------|
+| 44806|   220|  23| 501| 635|1654  |20296 |6842   | 23268| 23268|chloro-unitigs.fa   |
+| 43230|   455|  81| 500| 701|1314  |8420  |5372   | 24256| 24256|chloro-contigs.fa   |
+| 42885|   391|  54| 500| 848|2136  |10810 |7536   | 43898| 43898|chloro-scaffolds.fa |
+
+
 where it seems that the N50 is much better for k=64 than for k=31. We are looking mostly on the scaffolds because the scaffolds are kind complete structure for the assembly and they are going to be used in the gene annotation! The N50 = 2136 seems good since is close to the gene size, since the sum of the bases is 620229. I would expect though that the E size should be higher but it is still good. 
 
 
