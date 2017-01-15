@@ -96,6 +96,8 @@ chloro-2.dot		      chloro-4.dot     chloro-6.dist.dot  chloro-8.dot	     chloro
 
 
 * The statistics for k=31:
+
+
 |       n| n.500| L50| min| N80|  N50|  N20| E.size|   max|     sum|name                |
 |-------:|-----:|---:|---:|---:|----:|----:|------:|-----:|-------:|:-------------------|
 | 2266570|   859| 306| 500| 569|  736| 1126|    923|  4189|  657047|chloro-unitigs.fa   |
