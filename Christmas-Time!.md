@@ -68,3 +68,15 @@ The assembler run normally and perfect! I realized that my main problem was the 
 - name: name of the output file
 - k=31: means that k is 31 in the de Bruijn graph 
 - in: the input file which contains the reads
+
+
+- Output files from Abyss (help from **https://github.com/bcgsc/abyss/wiki/ABySS-File-Formats**) :
+  -  name-contigs.fa     Final contigs in Fasta format  
+  -  name-contigs.dot    contig overlap graph (Graphviz format)
+  -  name-bubbles.fa     Equal-length variant sequences (fasta format)
+  -  name-indel.fa       Different-length variant sequences (fasta)   
+  -  .dist               Estimates the distance between contigs
+  -  .path              Lista of merged contigs 
+  -  .hist              Histogram of a library
+  -  coverage.hist      K-mer coverage in histogram
+  -  -stats             Statistics(e.g. N50) for the unitigs, contigs, scaffolds
