@@ -103,3 +103,10 @@ chloro-2.dot		      chloro-4.dot     chloro-6.dist.dot  chloro-8.dot	     chloro
 | 2266570|   859| 306| 500| 569|  736| 1126|    923|  4189|  657047|chloro-unitigs.fa   |
 | 2262606|  1312| 336| 500| 654| 1065| 2576|   2027| 15765| 1357433|chloro-contigs.fa   |
 | 2262343|  1279| 308| 500| 681| 1201| 2820|   2410| 18833| 1419923|chloro-scaffolds.fa |
+
+
+
+* Notes (also for k=64):
+  * N50 and E-size should be high as they are somehow here. Because that means that long scaffolds have been assembled
+  * L50: number of scaffolds to reach N50. It must be low so that long but few scaffolds have been generated
+  * we can observe that max is high which is good because chloroplast genome is circular.
