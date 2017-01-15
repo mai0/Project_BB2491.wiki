@@ -85,12 +85,19 @@ The assembler run normally and perfect! I realized that my main problem was the 
 
 * So the output files are:
 chloro-2.dot1    chloro-4.fa	  chloro-6.dot	     chloro-8.f   chloro-stats.md    
-abyss_k64       chloro-2.fa      chloro-4.fa.fai     chloro-6.fa	     chloro-bubbles.fa	   chloro-stats.tab   
+abyss_k64       chloro-2.fa      chloro-4.fa.fai     chloro-6.f   chloro-bubbles.fa	   chloro-stats.tab   
 Abyss_try1_sbatch.sh	      chloro-2.path    chloro-4.path1	  chloro-6.hist      chloro-contigs.dot    chloro-unitigs.fa  
 Abyss_try2_sbatch.sh	      chloro-3.dist    chloro-4.path2	  chloro-6.path      chloro-contigs.fa	   coverage.hist      
 Abyss_try3_sbatch.sh	      chloro-3.dot     chloro-4.path3	  chloro-6.path.dot  chloro-indel.fa	    
 chloro-1.dot		      chloro-3.fa      chloro-5.dot	  chloro-7.dot	     chloro-scaffolds.dot  reference.fasta   
 chloro-1.fa		      chloro-3.fa.fai  chloro-5.fa	  chloro-7.fa	     chloro-scaffolds.fa   
 chloro-1.path		      chloro-3.hist    chloro-5.path	  chloro-7.path      chloro-stats	   
-chloro-2.dot		      chloro-4.dot     chloro-6.dist.dot  chloro-8.dot	     chloro-stats.csv	   
+chloro-2.dot		      chloro-4.dot     chloro-6.dist.dot  chloro-8.dot	     chloro-stats.csv
+
+
+* The statistics for k=31:
+n	n:500   L50     min     N80     N50     N20     E-size  max     sum     name
+2266570 859     306     500     569     736     1126    923     4189    657047  chloro-unitigs.fa
+2262606 1312    336     500     654     1065    2576    2027    15765   1357433 chloro-contigs.fa
+2262343 1279    308     500     681     1201    2820    2410    18833   1419923 chloro-scaffolds.fa	   
 
