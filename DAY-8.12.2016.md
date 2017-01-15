@@ -1,4 +1,7 @@
-Oliver today realized that we had a problem with the data that Lara gave us. So discussed a bit and he sent an email for  clarification.
+# A small problem with our data
+## ''We must free ourselves of the hope that the sea will ever rest. We must learn to sail in high winds, Onasis''
+
+Oliver today realized that we had a problem with the data that Lars gave us. So discussed a bit and he sent an email for  clarification.
 
 ''I was just looking at making my config file for running SOAPdenovo and was noticing that it can only take interleaved paired reads in one file if it is a fasta file and not in a fastq for some reason. So to solve this I was looking at converting the fastq to fasta so soap could take it or to separate the paired reads into separate files. However, as I started to examine the file it didn’t seem like the reads came paired like you explained in the email.
 
