@@ -1,3 +1,6 @@
+# 
+## ''Since we cannot change reality, let us change the eyes which see reality, Kazantzakis''
+
 Today I will run Abyss with k-64 to check if there are differences in the statistical analysis, compared to k=31.
 
 I run the script below:
