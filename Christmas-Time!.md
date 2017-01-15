@@ -44,7 +44,7 @@ abyss-pe k=64 name=spruce_2 in='proj/g2016025/Group1/data/z4006c01.g.ipe.1.fq /p
 
 The job was cancelled again!
 
-* 3rd version was for k=31: 
+* 3rd version was for k=31 (based on documentation in Uppmax): 
  ''#!/bin/bash -l
 
 ##### #SBATCH -A g2016025
@@ -67,7 +67,7 @@ The assembler run normally and perfect! I realized that my main problem was the 
 - pe: the reads are paired end
 - name: name of the output file
 - k=31: means that k is 31 in the de Bruijn graph 
-- in: the input file which contains the reads
+- in: the input file which contains the reads. Where the reads have the suffix /1 and /2 which means the forward and reverse reads belonging in the same fragment. 
 
 
 - Output files from Abyss (help from **https://github.com/bcgsc/abyss/wiki/ABySS-File-Formats**) :
@@ -80,3 +80,17 @@ The assembler run normally and perfect! I realized that my main problem was the 
   -  .hist              Histogram of a library
   -  coverage.hist      K-mer coverage in histogram
   -  -stats             Statistics(e.g. N50) for the unitigs, contigs, scaffolds
+
+
+
+* So the output files are:
+chloro-2.dot1    chloro-4.fa	  chloro-6.dot	     chloro-8.f   chloro-stats.md    
+abyss_k64       chloro-2.fa      chloro-4.fa.fai     chloro-6.fa	     chloro-bubbles.fa	   chloro-stats.tab   
+Abyss_try1_sbatch.sh	      chloro-2.path    chloro-4.path1	  chloro-6.hist      chloro-contigs.dot    chloro-unitigs.fa  
+Abyss_try2_sbatch.sh	      chloro-3.dist    chloro-4.path2	  chloro-6.path      chloro-contigs.fa	   coverage.hist      
+Abyss_try3_sbatch.sh	      chloro-3.dot     chloro-4.path3	  chloro-6.path.dot  chloro-indel.fa	    
+chloro-1.dot		      chloro-3.fa      chloro-5.dot	  chloro-7.dot	     chloro-scaffolds.dot  reference.fasta   
+chloro-1.fa		      chloro-3.fa.fai  chloro-5.fa	  chloro-7.fa	     chloro-scaffolds.fa   
+chloro-1.path		      chloro-3.hist    chloro-5.path	  chloro-7.path      chloro-stats	   
+chloro-2.dot		      chloro-4.dot     chloro-6.dist.dot  chloro-8.dot	     chloro-stats.csv	   
+
