@@ -4,11 +4,11 @@
 Today I started writing the small script to run Abyss:
 * '' #!/bin/bash -l
 
-#SBATCH -A g2016025
-#SBATCH -p node
-#SBATCH -n 8
-#SBATCH -t 1:00:00
-#SBATCH -J sprucecp_assembly_abyss
+##### #SBATCH -A g2016025
+##### #SBATCH -p node
+##### #SBATCH -n 8
+##### #SBATCH -t 1:00:00
+##### #SBATCH -J sprucecp_assembly_abyss
 
 module load bioinfo-tools
 module load abyss/1.3.7
