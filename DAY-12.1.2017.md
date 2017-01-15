@@ -1,5 +1,5 @@
 # Poster Meeting
-
+## “The whole life of a man is but a point in time; let us enjoy it, Plutarch”
 
 We finally meet altogether !!!
 
