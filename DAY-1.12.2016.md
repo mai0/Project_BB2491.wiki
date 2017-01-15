@@ -1,3 +1,7 @@
+# Answers in our questions
+## ''You'll come to learn a great deal if you study the Insignificant in depth, Elytis''
+
+
 We received an answer from Lars:
 
 1. Will we be assembling the complete genome? We obviously think not, therefore, will our data be a subset? And do we assemble everything (nuclear, mitoch., chlor.) and then extract contigs specific to chloroplasts?
