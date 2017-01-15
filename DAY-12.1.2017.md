@@ -3,6 +3,8 @@
 
 We finally meet altogether !!!
 
+
+(In the meanwhile I was studying for the exam of Applied Gene Technology)
 We have already started working on the poster preparation, but we wanted to try some things regarding the inverted repeats and the gc content.
 
 Regarding the inverted repeats we tried to use different databases as:
@@ -20,8 +22,32 @@ At the same time I have started from the previous night to try to calculate the 
 I tried then to run locally, through the main database of EMBOSS: http://www.bioinformatics.nl/cgi-bin/emboss/geecee
 
 The file I used was: chloro-scaffolds.fa
+The results look like that:
 
-....
+
+| X.Sequence| GC.conent|
+|----------:|---------:|
+|          1|      0.47|
+|          2|      0.41|
+|          3|      0.38|
+|          4|      0.47|
+|          6|      0.43|
+|          7|      0.66|
+|          9|      0.48|
+|         10|      0.50|
+|         11|      0.40|
+|         12|      0.41|
+|         15|      0.45|
+|         17|      0.36|
+|         18|      0.56|
+|         20|      0.45|
+|         21|      0.44|
+|         22|      0.48|
+|         26|      0.25|
+|         28|      0.32|
+|         29|      0.50|
+|         30|      0.39|
+|         31|      0.36|
 
 
 
