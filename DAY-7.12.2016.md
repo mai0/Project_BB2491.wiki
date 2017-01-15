@@ -4,9 +4,11 @@
 Today we had the Seminar 2:
 
 We discussed with Oliver about our plan
-Assemblers that we will use:
+Assemblers that we will use (based on what is available on Uppmax (http://www.uppmax.uu.se/resources/software/installed-software/):
 - SOAP 
 - Abyss
+
+
 
 - We will identify chloroplasts
 - Mummar to sequence towards the reference genome
