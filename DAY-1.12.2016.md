@@ -18,6 +18,6 @@ Can you find information about the cp abundance?
 Newbler is an old assembler, primarily for 454 reads, so not an interesting option. Velvet is also a bit old. SOAP is probably a good alternative, as is ABySS. Start with one or two assemblers and see where it takes you!
 
 
- 3. Will we be using mummer for extracting cp contigs from the assembly?
+3. Will we be using mummer for extracting cp contigs from the assembly?
 
 That might work. How would you use it?
