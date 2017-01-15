@@ -2,7 +2,9 @@
 ## ''There is nothing permanent except change, Heraclitus''
 
 Today I started writing the small script to run Abyss:
-* '' #!/bin/bash -l
+
+* 1st attempt
+ '' #!/bin/bash -l
 
 ##### #SBATCH -A g2016025
 ##### #SBATCH -p node
@@ -25,7 +27,8 @@ the job to be terminated.
 
 I didn't understand the cause of that problem, so I continued by altering some parts of the script and experimenting!!
 
-*'' #!/bin/bash -l
+* 2nd attempt
+'' #!/bin/bash -l
 
 ##### #SBATCH -A g2016025
 ##### #SBATCH -p node
@@ -41,8 +44,8 @@ abyss-pe k=64 name=spruce_2 in='proj/g2016025/Group1/data/z4006c01.g.ipe.1.fq /p
 
 The job was cancelled again!
 
-My 3rd version was for k=31: 
-* ''#!/bin/bash -l
+* 3rd version was for k=31: 
+ ''#!/bin/bash -l
 
 ##### #SBATCH -A g2016025
 ##### #SBATCH -p node
